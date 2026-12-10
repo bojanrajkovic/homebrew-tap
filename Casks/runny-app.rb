@@ -3,10 +3,10 @@
 # the next release overwrites it. version, url, and sha256 are filled in by
 # the workflow from the package step's own checksum, never a re-download.
 cask "runny-app" do
-  version "1.2.1"
-  sha256 "9394ee1b3f0ef48574a227522abeca9852eafd905c133ba2bd075df99c3ced37"
+  version "1.2.2"
+  sha256 "5e59c9c433404fc12640265d174af4465a0d4806502a8e00126ff965a9dc823c"
 
-  url "https://github.com/bojanrajkovic/runny/releases/download/v1.2.1/Runny_1.2.1.dmg"
+  url "https://github.com/bojanrajkovic/runny/releases/download/v1.2.2/Runny_1.2.2.dmg"
   name "Runny"
   desc "Observable macOS GitHub Actions runner daemon on Virtualization.framework"
   homepage "https://github.com/bojanrajkovic/runny"

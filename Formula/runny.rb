@@ -8,9 +8,9 @@
 class Runny < Formula
   desc "Observable macOS GitHub Actions runner daemon on Virtualization.framework"
   homepage "https://github.com/bojanrajkovic/runny"
-  version "1.2.1"
-  url "https://github.com/bojanrajkovic/runny/releases/download/v1.2.1/runny_1.2.1_darwin_arm64.tar.gz"
-  sha256 "1e913791d9935edc4830607cd47ce2d0bf319d9eb05b899a9ba78251b4259a52"
+  version "1.2.2"
+  url "https://github.com/bojanrajkovic/runny/releases/download/v1.2.2/runny_1.2.2_darwin_arm64.tar.gz"
+  sha256 "a3f7b710473d6470055e79a101a46df66548bb2243a8d1944eed38817aff7556"
   license "MIT"
 
   depends_on :macos
